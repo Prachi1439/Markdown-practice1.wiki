@@ -17,7 +17,16 @@ And hence SCRUM adopts the technique where even though the problem may not be fu
 
 ![](![My Bitcoin](https://github.com/bitcoin.png))
 
+![](https://github.com/Prachi1439/Markdown-practice1/blob/main/bitcoin.png)
 
+![](https://www.poms.com/wp-content/uploads/2020/09/scrum-master-certified.png)
 
+## How to create table
+
+S.No | Date | Ph Number | Name
+---|---|---|---
+1 | 16/1/22 | 98000000 | PGD
+2 | 16/1/22 | 98000001 | KND
+   |---|---|---
 
 Refernce 
