@@ -13,3 +13,5 @@ The blockchain is the technology behind Bitcoin. Bitcoin is the digital token, a
 https://ect.co.in/about-us/
 
 [Learning Markdown](#Learning-Markdown)
+
+![](https://github.com/Prachi1439/Markdown-practice1/blob/main/wp1.png)
